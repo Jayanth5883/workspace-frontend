@@ -22,7 +22,7 @@ const navItems = [
   { to: '/dashboard', label: 'Dashboard', icon: HomeIcon },
   { to: '/users', label: 'User Management', icon: UsersIcon },
   { to: '/employees', label: 'Employees', icon: BriefcaseIcon },
-  { to: '/chat', label: 'Private Chat', icon: MessageIcon },
+  { to: '/chat', label: 'Chat Box', icon: MessageIcon },
 ];
 
 const accountItems = [
@@ -120,7 +120,7 @@ function AppLayout({ children }) {
             <span className="auth-brand-icon">
               <ShieldIcon size={16} />
             </span>
-            <span>AuthPortal</span>
+            <span>TeamDesk</span>
           </Link>
 
           <button

@@ -12,18 +12,18 @@ import {
 } from '../components/Icons';
 
 const quickLinks = [
-  // {
-  //   to: '/profile',
-  //   title: 'My Profile',
-  //   description: 'View your account details, user ID, and registration timestamp.',
-  //   icon: UserIcon,
-  // },
-  // {
-  //   to: '/change-password',
-  //   title: 'Change Password',
-  //   description: 'Update your login credentials to keep your account secure.',
-  //   icon: KeyIcon,
-  // },
+  {
+    to: '/profile',
+    title: 'My Profile',
+    description: 'View your account details, user ID, and registration timestamp.',
+    icon: UserIcon,
+  },
+  {
+    to: '/change-password',
+    title: 'Change Password',
+    description: 'Update your login credentials to keep your account secure.',
+    icon: KeyIcon,
+  },
   {
     to: '/users',
     title: 'User Management',
@@ -38,7 +38,7 @@ const quickLinks = [
   },
   {
     to: '/chat',
-    title: 'chat box',
+    title: 'Chat box',
     description: 'Send real-time direct messages and see live online presence.',
     icon: MessageIcon,
   },
@@ -94,7 +94,7 @@ function Dashboard() {
             <div className="feature-card-title">{title}</div>
             <p className="feature-card-desc">{description}</p>
             <span className="feature-card-link">
-              Open <ArrowRightIcon size={14} />
+              Open module <ArrowRightIcon size={14} />
             </span>
           </Link>
         ))}

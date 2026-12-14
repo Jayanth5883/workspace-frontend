@@ -165,7 +165,7 @@ function Chat() {
         <div>
             <div className="page-header">
                 <div>
-                    <h1 className="page-title">Private Chat</h1>
+                    <h1 className="page-title">Chat Box</h1>
                     <p className="page-subtitle">
                         Real-time direct messaging with live presence indicators.
                     </p>
@@ -275,8 +275,8 @@ function Chat() {
                                         <div className="chat-user-status">
                                             <span
                                                 className={`status-dot ${onlineUsers.includes(selectedUser.id)
-                                                        ? 'status-dot-online'
-                                                        : 'status-dot-offline'
+                                                    ? 'status-dot-online'
+                                                    : 'status-dot-offline'
                                                     }`}
                                             />
                                             <span>
