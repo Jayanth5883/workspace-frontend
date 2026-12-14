@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { EyeIcon, EyeOffIcon, ShieldIcon } from '../components/Icons';
+import { EyeIcon, EyeOffIcon } from '../components/Icons';
 
 function Login() {
   const { login } = useAuth();
@@ -35,7 +35,11 @@ function Login() {
       <form className="auth-card" onSubmit={handleSubmit}>
         <div className="auth-brand">
           <span className="auth-brand-icon">
-            <ShieldIcon size={18} />
+            <img
+              src="/team-work-icon.jpg"
+              alt="Team work"
+              className="auth-brand-image"
+            />
           </span>
           <span className="auth-brand-name">TeamDesk</span>
         </div>
