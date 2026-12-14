@@ -13,18 +13,6 @@ import {
 
 const quickLinks = [
   {
-    to: '/profile',
-    title: 'My Profile',
-    description: 'View your account details, user ID, and registration timestamp.',
-    icon: UserIcon,
-  },
-  {
-    to: '/change-password',
-    title: 'Change Password',
-    description: 'Update your login credentials to keep your account secure.',
-    icon: KeyIcon,
-  },
-  {
     to: '/users',
     title: 'User Management',
     description: 'Browse users across V1/V2 APIs, filter by role, and inspect profiles.',
