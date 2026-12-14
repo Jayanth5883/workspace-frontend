@@ -38,7 +38,7 @@ const quickLinks = [
   },
   {
     to: '/chat',
-    title: 'Private Chat',
+    title: 'chat box',
     description: 'Send real-time direct messages and see live online presence.',
     icon: MessageIcon,
   },
@@ -94,7 +94,7 @@ function Dashboard() {
             <div className="feature-card-title">{title}</div>
             <p className="feature-card-desc">{description}</p>
             <span className="feature-card-link">
-              Open module <ArrowRightIcon size={14} />
+              Open <ArrowRightIcon size={14} />
             </span>
           </Link>
         ))}
