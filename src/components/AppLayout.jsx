@@ -56,7 +56,7 @@ function AppLayout({ children }) {
             <span className="auth-brand-icon">
               <ShieldIcon size={18} />
             </span>
-            <span>AuthPortal</span>
+            <span>TeamDesk</span>
           </Link>
         </div>
 
