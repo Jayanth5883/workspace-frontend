@@ -37,7 +37,7 @@ function Login() {
           <span className="auth-brand-icon">
             <ShieldIcon size={18} />
           </span>
-          <span className="auth-brand-name">AuthPortal</span>
+          <span className="auth-brand-name">TeamDesk</span>
         </div>
 
         <div className="auth-header">
