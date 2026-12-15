@@ -8,7 +8,6 @@ import {
   LogOutIcon,
   MenuIcon,
   MessageIcon,
-  ShieldIcon,
   UserIcon,
   UsersIcon,
 } from './Icons';
@@ -54,7 +53,11 @@ function AppLayout({ children }) {
         <div className="sidebar-header">
           <Link to="/dashboard" className="sidebar-brand" onClick={closeSidebar}>
             <span className="auth-brand-icon">
-              <ShieldIcon size={18} />
+              <img
+                src="/team-work-icon.jpg"
+                alt="Team work"
+                className="auth-brand-image"
+              />
             </span>
             <span>TeamDesk</span>
           </Link>
@@ -118,7 +121,11 @@ function AppLayout({ children }) {
         <header className="mobile-topbar">
           <Link to="/dashboard" className="sidebar-brand">
             <span className="auth-brand-icon">
-              <ShieldIcon size={16} />
+              <img
+                src="/team-work-icon.jpg"
+                alt="Team work"
+                className="auth-brand-image"
+              />
             </span>
             <span>TeamDesk</span>
           </Link>

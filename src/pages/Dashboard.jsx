@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { getInitials } from '../components/AppLayout';
 import {
-  ArrowRightIcon,
   BriefcaseIcon,
   KeyIcon,
   LogOutIcon,
@@ -81,9 +80,6 @@ function Dashboard() {
             </div>
             <div className="feature-card-title">{title}</div>
             <p className="feature-card-desc">{description}</p>
-            <span className="feature-card-link">
-              Open module <ArrowRightIcon size={14} />
-            </span>
           </Link>
         ))}
       </section>
